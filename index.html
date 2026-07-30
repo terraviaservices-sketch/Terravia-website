@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terravia Services Limited | Elevating Real Estate Standards</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        terravia: {
+                            green: '#0C3B2E',    /* Primary Rich Forest Green */
+                            greenLight: '#185343',
+                            greenDark: '#062018',
+                            gold: '#D4AF37',     /* Metallic Accent Gold */
+                            goldHover: '#B89628',
+                            goldLight: '#F3E5AB',
+                            slate: '#1E293B',
+                            cream: '#F8FAF8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'gold-glow': '0 10px 25px -5px rgba(212, 175, 55, 0.25)',
+                        'green-glow': '0 10px 25px -5px rgba(12, 59, 46, 0.3)',
+                        'card-hover': '0 20px 30px -10px rgba(0, 0, 0, 0.12)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Custom Scrollbar & Gradient accents */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F1F5F9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0C3B2E;
+            border-radius: 4px;
+        }
+        .bg-gold-gradient {
+            background: linear-gradient(135deg, #E6CA65 0%, #D4AF37 50%, #B89628 100%);
+        }
+        .bg-green-gradient {
+            background: linear-gradient(135deg, #0C3B2E 0%, #185343 100%);
+        }
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-slate-800 font-sans antialiased selection:bg-terravia-gold selection:text-terravia-greenDark">
+
+    <!-- TOP UTILITY BAR -->
+    <div class="bg-terravia-greenDark text-gray-300 text-xs py-2 px-4 border-b border-terravia-green/40">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
+            <div class="flex items-center space-x-6">
+                <!-- PLACEHOLDER: Contact phone number -->
+                <span class="flex items-center space-x-2"><i class="fa-solid fa-phone text-terravia-gold"></i> <span>+234 803 9559 760</span></span>
+                <span class="flex items-center space-x-2"><i class="fa-solid fa-phone text-terravia-gold"></i> <span>+234 802 7926 510</span></span>
+                <!-- PLACEHOLDER: Contact email address -->
+                <span class="hidden sm:flex items-center space-x-2"><i class="fa-solid fa-envelope text-terravia-gold"></i> <span>terraviaservices@gmail.com</span></span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <span class="text-terravia-gold font-medium"><i class="fa-solid fa-award mr-1"></i> Elevating Real Estate Standards</span>
+                <div class="h-3 w-px bg-gray-700 hidden sm:block"></div>
+                <div class="flex items-center space-x-3 text-xs">
+                    <a href="#" class="hover:text-terravia-gold transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="hover:text-terravia-gold transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="hover:text-terravia-gold transition"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN NAVBAR -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm transition-all duration-300" id="mainHeader">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- LOGO PLACEHOLDER -->
+                <!-- ========================================================================= -->
+                <!-- PLACEHOLDER INSTRUCTION: Replace this SVG & text container below with   -->
+                <!-- your official logo image tag when ready, e.g.,                             -->
+                <!-- <img src="assets/images/terravia-logo.png" alt="Terravia Logo" class="h-12"> -->
+                <!-- ========================================================================= -->
+                <a href="#home" class="flex items-center space-x-3 group">
+                    <img src="Logo.png" alt="Terravia Services Limited" class="h-14 w-auto">
+                    <div class="flex flex-col">
+                        <span class="text-2xl font-extrabold text-terravia-green tracking-tight uppercase leading-none">
+                            TERRAVIA
+                        </span>
+                        <span class="text-[10px] font-semibold tracking-widest text-terravia-gold uppercase">
+                            SERVICES LIMITED
+                        </span>
+                    </div>
+                </a>
+
+                <!-- DESKTOP NAVIGATION LINKS -->
+                <nav class="hidden md:flex items-center space-x-8 font-medium text-sm text-slate-700">
+                    <a href="#home" class="hover:text-terravia-green transition duration-150 py-2 border-b-2 border-transparent hover:border-terravia-gold">Home</a>
+                    <a href="#listings" class="hover:text-terravia-green transition duration-150 py-2 border-b-2 border-transparent hover:border-terravia-gold">Listings</a>
+                    <a href="#neighborhoods" class="hover:text-terravia-green transition duration-150 py-2 border-b-2 border-transparent hover:border-terravia-gold">Neighborhoods</a>
+                    <a href="#sell" class="hover:text-terravia-green transition duration-150 py-2 border-b-2 border-transparent hover:border-terravia-gold">Sell Your Home</a>
+                    <a href="#about" class="hover:text-terravia-green transition duration-150 py-2 border-b-2 border-transparent hover:border-terravia-gold">About Us</a>
+                    <a href="#calculator" class="hover:text-terravia-green transition duration-150 py-2 border-b-2 border-transparent hover:border-terravia-gold">Mortgage Tool</a>
+                </nav>
+
+                <!-- HEADER CTA BUTTON -->
+                <div class="hidden lg:flex items-center space-x-4">
+                    <button onclick="openModal('consultationModal')" class="bg-terravia-green hover:bg-terravia-greenLight text-white px-5 py-2.5 rounded-lg font-semibold text-sm transition-all shadow-md hover:shadow-lg border border-terravia-gold/30 flex items-center space-x-2">
+                        <i class="fa-regular fa-calendar-check text-terravia-gold"></i>
+                        <span>Schedule Consultation</span>
+                    </button>
+                </div>
+
+                <!-- MOBILE MENU BUTTON -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobileMenuBtn" class="text-slate-700 hover:text-terravia-green p-2 focus:outline-none" aria-label="Toggle Navigation">
+                        <i class="fa-solid fa-bars text-2xl" id="menuIcon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- MOBILE MENU DRAWER -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-gray-200 px-4 pt-2 pb-6 space-y-3 shadow-xl">
+            <a href="#home" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-terravia-cream hover:text-terravia-green">Home</a>
+            <a href="#listings" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-terravia-cream hover:text-terravia-green">Listings</a>
+            <a href="#neighborhoods" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-terravia-cream hover:text-terravia-green">Neighborhoods</a>
+            <a href="#sell" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-terravia-cream hover:text-terravia-green">Sell Your Home</a>
+            <a href="#about" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-terravia-cream hover:text-terravia-green">About Us</a>
+            <a href="#calculator" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-terravia-cream hover:text-terravia-green">Mortgage Calculator</a>
+            <div class="pt-2">
+                <button onclick="openModal('consultationModal')" class="w-full bg-terravia-green text-white py-3 rounded-lg font-semibold text-center flex items-center justify-center space-x-2">
+                    <i class="fa-regular fa-calendar-check text-terravia-gold"></i>
+                    <span>Schedule Consultation</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative min-h-[90vh] flex items-center justify-center bg-terravia-greenDark overflow-hidden py-20">
+        <!-- HERO BACKGROUND IMAGE WITH OVERLAY -->
+        <div class="absolute inset-0 z-0">
+            <!-- PLACEHOLDER: Main Hero Banner Image -->
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=80" 
+                 alt="Terravia Luxury Property" 
+                 class="w-full h-full object-cover object-center opacity-35 scale-105 transition-transform duration-10000"
+                 onerror="this.src='https://placehold.co/1920x1080/0C3B2E/FFFFFF?text=Terravia+Luxury+Real+Estate'">
+            <div class="absolute inset-0 bg-gradient-to-t from-terravia-greenDark via-terravia-greenDark/70 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+            
+            <!-- TAGLINE BADGE -->
+            <div class="inline-flex items-center space-x-2 bg-terravia-green/80 border border-terravia-gold/40 px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-widest text-terravia-gold mb-6 backdrop-blur-md">
+                <i class="fa-solid fa-crown text-terravia-gold"></i>
+                <span>Elevating Real Estate Standards</span>
+            </div>
+
+            <!-- MAIN HEADLINE -->
+            <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-tight mb-6">
+                Redefining Luxury & <br class="hidden sm:inline">
+                <span class="text-gold-gradient">Premium Property</span> Management
+            </h1>
+
+            <!-- SUBHEADLINE -->
+            <p class="max-w-3xl mx-auto text-lg sm:text-xl text-gray-200 font-light mb-10 leading-relaxed">
+                Discover exceptional properties and premium real estate advisory with <strong class="font-semibold text-white">Terravia Services Limited</strong>. Your trusted partner for elevated living.
+            </p>
+
+            <!-- SEARCH BAR COMPONENT (INTERACTIVE FILTER) -->
+            <div class="max-w-4xl mx-auto glass-panel p-4 sm:p-6 rounded-2xl shadow-2xl border border-white/20 text-slate-800 text-left">
+                
+                <!-- BUY / RENT TABS -->
+                <div class="flex space-x-2 border-b border-gray-200 pb-3 mb-4">
+                    <button id="tabBuy" onclick="switchSearchTab('buy')" class="px-6 py-2 rounded-lg font-bold text-sm transition-all duration-200 bg-terravia-green text-white shadow-md">
+                        <i class="fa-solid fa-key mr-2 text-terravia-gold"></i>Buy Property
+                    </button>
+                    <button id="tabRent" onclick="switchSearchTab('rent')" class="px-6 py-2 rounded-lg font-semibold text-sm transition-all duration-200 text-slate-600 hover:text-terravia-green hover:bg-gray-100">
+                        <i class="fa-solid fa-building mr-2"></i>Rent Property
+                    </button>
+                </div>
+
+                <!-- SEARCH INPUT FORM -->
+                <form id="heroSearchForm" onsubmit="handleHeroSearch(event)" class="grid grid-cols-1 md:grid-cols-4 gap-4 items-end">
+                    
+                    <!-- Location Field -->
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Location / Neighborhood</label>
+                        <div class="relative">
+                            <i class="fa-solid fa-location-dot absolute left-3 top-3.5 text-terravia-green"></i>
+                            <select id="searchLocation" class="w-full bg-gray-50 border border-gray-300 rounded-lg pl-9 pr-4 py-2.5 text-sm font-medium focus:ring-2 focus:ring-terravia-gold focus:border-terravia-green focus:outline-none">
+                                <option value="">All Locations</option>
+                                <option value="Suburban Villa">Suburban Heights</option>
+                                <option value="Downtown Penthouse">Downtown Core</option>
+                                <option value="Contemporary Family">Greenway Estate</option>
+                                <option value="Waterfront">Bayview Ridge</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Property Type -->
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Property Type</label>
+                        <div class="relative">
+                            <i class="fa-solid fa-house-chimney absolute left-3 top-3.5 text-terravia-green"></i>
+                            <select id="searchType" class="w-full bg-gray-50 border border-gray-300 rounded-lg pl-9 pr-4 py-2.5 text-sm font-medium focus:ring-2 focus:ring-terravia-gold focus:border-terravia-green focus:outline-none">
+                                <option value="">All Types</option>
+                                <option value="Villa">Single Family Villa</option>
+                                <option value="Penthouse">Executive Penthouse</option>
+                                <option value="Residence">Family Residence</option>
+                                <option value="Commercial">Commercial / Office</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Price Range -->
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Price Range</label>
+                        <div class="relative">
+                            <i class="fa-solid fa-tag absolute left-3 top-3.5 text-terravia-green"></i>
+                            <select id="searchPrice" class="w-full bg-gray-50 border border-gray-300 rounded-lg pl-9 pr-4 py-2.5 text-sm font-medium focus:ring-2 focus:ring-terravia-gold focus:border-terravia-green focus:outline-none">
+                                <option value="">Any Price</option>
+                                <option value="500000">$0 - $600,000</option>
+                                <option value="1000000">$600,000 - $1,000,000</option>
+                                <option value="1500000">$1,000,000+</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Action Button -->
+                    <div>
+                        <button type="submit" class="w-full bg-terravia-gold hover:bg-terravia-goldHover text-terravia-greenDark font-bold py-2.5 px-4 rounded-lg transition-all duration-200 flex items-center justify-center space-x-2 shadow-md hover:shadow-lg">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <span>Search Properties</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- KEY STATS STRIP -->
+            <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto border-t border-white/10 pt-8">
+                <div>
+                    <p class="text-3xl font-extrabold text-terravia-gold">$450M+</p>
+                    <p class="text-xs text-gray-300 font-light mt-1 uppercase tracking-wider">Properties Sold</p>
+                </div>
+                <div>
+                    <p class="text-3xl font-extrabold text-terravia-gold">99.2%</p>
+                    <p class="text-xs text-gray-300 font-light mt-1 uppercase tracking-wider">Client Satisfaction</p>
+                </div>
+                <div>
+                    <p class="text-3xl font-extrabold text-terravia-gold">15+</p>
+                    <p class="text-xs text-gray-300 font-light mt-1 uppercase tracking-wider">Years Excellence</p>
+                </div>
+                <div>
+                    <p class="text-3xl font-extrabold text-terravia-gold">250+</p>
+                    <p class="text-xs text-gray-300 font-light mt-1 uppercase tracking-wider">Exclusive Listings</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION C: FEATURED LISTINGS GRID -->
+    <section id="listings" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <span class="text-terravia-gold font-bold text-xs uppercase tracking-widest block mb-2">Curated Portfolio</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-terravia-green tracking-tight">
+                        Featured Properties
+                    </h2>
+                    <p class="text-slate-600 mt-2 max-w-xl">
+                        Handpicked luxury homes and investment opportunities managed exclusively by Terravia Services Limited.
+                    </p>
+                </div>
+                <div class="mt-4 md:mt-0 flex space-x-2">
+                    <button onclick="filterProperties('all')" class="property-filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-terravia-green text-white active-filter">All</button>
+                    <button onclick="filterProperties('Villa')" class="property-filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-gray-100 text-slate-700 hover:bg-gray-200">Villas</button>
+                    <button onclick="filterProperties('Penthouse')" class="property-filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-gray-100 text-slate-700 hover:bg-gray-200">Penthouses</button>
+                    <button onclick="filterProperties('Residence')" class="property-filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-gray-100 text-slate-700 hover:bg-gray-200">Residences</button>
+                </div>
+            </div>
+
+            <!-- CARDS CONTAINER -->
+            <div id="listingsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- PROPERTY CARD 1 -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover flex flex-col" data-type="Villa" data-price="850000">
+                    <div class="relative h-64 overflow-hidden group">
+                        <!-- PLACEHOLDER: Modern Suburban Villa Image -->
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80" 
+                             alt="Modern Suburban Villa" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.src='https://placehold.co/800x600/0C3B2E/FFFFFF?text=Modern+Suburban+Villa'">
+                        <div class="absolute top-4 left-4 bg-terravia-green text-terravia-gold text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-md">
+                            For Sale
+                        </div>
+                        <div class="absolute top-4 right-4 bg-black/60 backdrop-blur-md text-white text-xs px-2.5 py-1 rounded-md font-medium">
+                            <i class="fa-solid fa-camera mr-1"></i> 12 Photos
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white font-extrabold text-2xl drop-shadow-md">
+                            $850,000
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-semibold text-terravia-gold uppercase tracking-wider">Suburban Heights</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">Modern Suburban Villa</h3>
+                            <p class="text-xs text-slate-500 mb-4 flex items-center">
+                                <i class="fa-solid fa-location-dot text-terravia-green mr-1.5"></i> 1422 Oakridge Lane, Grandview
+                            </p>
+                            
+                            <!-- SPECS GRID -->
+                            <div class="grid grid-cols-3 gap-2 py-3 border-y border-gray-100 text-xs font-medium text-slate-600 mb-6">
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Bedrooms</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bed text-terravia-green mr-1"></i> 4 Beds</span>
+                                </div>
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Bathrooms</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bath text-terravia-green mr-1"></i> 3.5 Baths</span>
+                                </div>
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Area</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-ruler-combined text-terravia-green mr-1"></i> 3,200 sqft</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button onclick="openPropertyModal(1)" class="w-full bg-slate-900 hover:bg-terravia-green text-white font-semibold py-3 rounded-xl transition-all duration-200 flex items-center justify-center space-x-2">
+                            <span>View Property Details</span>
+                            <i class="fa-solid fa-arrow-right text-xs text-terravia-gold"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PROPERTY CARD 2 -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover flex flex-col" data-type="Penthouse" data-price="1200000">
+                    <div class="relative h-64 overflow-hidden group">
+                        <!-- PLACEHOLDER: Downtown Penthouse Image -->
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" 
+                             alt="Downtown Executive Penthouse" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.src='https://placehold.co/800x600/0C3B2E/FFFFFF?text=Downtown+Penthouse'">
+                        <div class="absolute top-4 left-4 bg-terravia-green text-terravia-gold text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-md">
+                            For Sale
+                        </div>
+                        <div class="absolute top-4 right-4 bg-black/60 backdrop-blur-md text-white text-xs px-2.5 py-1 rounded-md font-medium">
+                            <i class="fa-solid fa-camera mr-1"></i> 18 Photos
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white font-extrabold text-2xl drop-shadow-md">
+                            $1,200,000
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-semibold text-terravia-gold uppercase tracking-wider">Downtown Core</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">Downtown Executive Penthouse</h3>
+                            <p class="text-xs text-slate-500 mb-4 flex items-center">
+                                <i class="fa-solid fa-location-dot text-terravia-green mr-1.5"></i> 88 Skyline Blvd, Suite 4200
+                            </p>
+                            
+                            <!-- SPECS GRID -->
+                            <div class="grid grid-cols-3 gap-2 py-3 border-y border-gray-100 text-xs font-medium text-slate-600 mb-6">
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Bedrooms</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bed text-terravia-green mr-1"></i> 3 Beds</span>
+                                </div>
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Bathrooms</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bath text-terravia-green mr-1"></i> 3 Baths</span>
+                                </div>
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Area</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-ruler-combined text-terravia-green mr-1"></i> 2,400 sqft</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button onclick="openPropertyModal(2)" class="w-full bg-slate-900 hover:bg-terravia-green text-white font-semibold py-3 rounded-xl transition-all duration-200 flex items-center justify-center space-x-2">
+                            <span>View Property Details</span>
+                            <i class="fa-solid fa-arrow-right text-xs text-terravia-gold"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PROPERTY CARD 3 -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover flex flex-col" data-type="Residence" data-price="550000">
+                    <div class="relative h-64 overflow-hidden group">
+                        <!-- PLACEHOLDER: Family Residence Image -->
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" 
+                             alt="Contemporary Family Residence" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.src='https://placehold.co/800x600/0C3B2E/FFFFFF?text=Contemporary+Family+Residence'">
+                        <div class="absolute top-4 left-4 bg-terravia-green text-terravia-gold text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-md">
+                            For Sale
+                        </div>
+                        <div class="absolute top-4 right-4 bg-black/60 backdrop-blur-md text-white text-xs px-2.5 py-1 rounded-md font-medium">
+                            <i class="fa-solid fa-camera mr-1"></i> 15 Photos
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white font-extrabold text-2xl drop-shadow-md">
+                            $550,000
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-semibold text-terravia-gold uppercase tracking-wider">Greenway Estate</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">Contemporary Family Residence</h3>
+                            <p class="text-xs text-slate-500 mb-4 flex items-center">
+                                <i class="fa-solid fa-location-dot text-terravia-green mr-1.5"></i> 504 Meadowbrook Way, Suburbia
+                            </p>
+                            
+                            <!-- SPECS GRID -->
+                            <div class="grid grid-cols-3 gap-2 py-3 border-y border-gray-100 text-xs font-medium text-slate-600 mb-6">
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Bedrooms</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bed text-terravia-green mr-1"></i> 3 Beds</span>
+                                </div>
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Bathrooms</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bath text-terravia-green mr-1"></i> 2 Baths</span>
+                                </div>
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Area</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-ruler-combined text-terravia-green mr-1"></i> 1,850 sqft</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button onclick="openPropertyModal(3)" class="w-full bg-slate-900 hover:bg-terravia-green text-white font-semibold py-3 rounded-xl transition-all duration-200 flex items-center justify-center space-x-2">
+                            <span>View Property Details</span>
+                            <i class="fa-solid fa-arrow-right text-xs text-terravia-gold"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION D: SELLER'S INTAKE / HOME VALUATION -->
+    <section id="sell" class="py-20 bg-terravia-green text-white relative overflow-hidden">
+        <!-- BACKGROUND DECORATION -->
+        <div class="absolute -right-24 -bottom-24 w-96 h-96 bg-terravia-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -left-24 -top-24 w-96 h-96 bg-terravia-greenLight/50 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="inline-flex items-center space-x-2 bg-terravia-gold/20 text-terravia-gold px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-widest border border-terravia-gold/30">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Maximize Your Equity</span>
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">
+                        Thinking of Selling Your Property?
+                    </h2>
+                    <p class="text-gray-200 text-lg leading-relaxed font-light">
+                        Get an accurate, data-backed estimate of your home's current market value from our senior advisory team at Terravia Services Limited.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 rounded-full bg-terravia-gold/20 flex items-center justify-center text-terravia-gold font-bold shrink-0">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-base">Comprehensive Market Analysis</h4>
+                                <p class="text-xs text-gray-300">We analyze hyper-local comparative sales and regional trends.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 rounded-full bg-terravia-gold/20 flex items-center justify-center text-terravia-gold font-bold shrink-0">
+                                <i class="fa-solid fa-bullseye"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-base">Bespoke Marketing Strategy</h4>
+                                <p class="text-xs text-gray-300">Tailored campaigns targeting high-net-worth active buyers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- VALUATION FORM -->
+                <div class="lg:col-span-6 bg-white text-slate-800 p-8 rounded-2xl shadow-2xl border border-terravia-gold/30">
+                    <h3 class="text-2xl font-bold text-terravia-green mb-1">Request Free Valuation</h3>
+                    <p class="text-xs text-slate-500 mb-6">Complete the details below for a complimentary home assessment report.</p>
+
+                    <!-- Replace existing <form id="valuationForm" ...> with: -->
+                        <form action="https://formspree.io/f/mwvgjejn" method="POST" id="valuationForm" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Property Address *</label>
+                            <input type="text" id="valAddress" required placeholder="e.g. 1234 Highland Boulevard, Suite A" class="w-full bg-gray-50 border border-gray-300 rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-terravia-gold focus:border-terravia-green outline-none">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Your Email Address *</label>
+                                <input type="email" id="valEmail" required placeholder="name@domain.com" class="w-full bg-gray-50 border border-gray-300 rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-terravia-gold focus:border-terravia-green outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Phone Number *</label>
+                                <input type="tel" id="valPhone" required placeholder="(555) 000-0000" class="w-full bg-gray-50 border border-gray-300 rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-terravia-gold focus:border-terravia-green outline-none">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Estimated Timeline to Sell</label>
+                            <select id="valTimeline" class="w-full bg-gray-50 border border-gray-300 rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-terravia-gold focus:border-terravia-green outline-none">
+                                <option value="Immediately">Immediately (0-30 days)</option>
+                                <option value="1-3 Months">1 - 3 Months</option>
+                                <option value="3-6 Months">3 - 6 Months</option>
+                                <option value="Just Curious">Just Curious / Researching</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="w-full bg-terravia-gold hover:bg-terravia-goldHover text-terravia-greenDark font-bold py-3.5 rounded-xl transition shadow-lg flex items-center justify-center space-x-2 text-sm uppercase tracking-wider">
+                            <i class="fa-solid fa-calculator"></i>
+                            <span>Get Free Valuation Report</span>
+                        </button>
+                    </form>
+
+                    <!-- SUCCESS ALERT MESSAGE -->
+                    <div id="valuationSuccess" class="hidden mt-4 p-4 bg-emerald-50 border border-emerald-300 rounded-lg text-emerald-800 text-sm">
+                        <div class="flex items-center space-x-2 font-bold mb-1">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span>Valuation Request Received!</span>
+                        </div>
+                        <p class="text-xs">A Terravia senior advisor will review property details and contact you within 24 hours.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION G: MORTGAGE & PAYMENT CALCULATOR -->
+    <section id="calculator" class="py-24 bg-terravia-cream relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-terravia-gold font-bold text-xs uppercase tracking-widest block mb-2">Financial Tools</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-terravia-green tracking-tight">
+                    Mortgage & Monthly Payment Calculator
+                </h2>
+                <p class="text-slate-600 mt-2 text-base">
+                    Plan your investment with ease. Estimate your projected monthly payments based on home price, down payment, interest rates, and loan tenure.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-gray-100 max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- INPUT CONTROLS -->
+                <div class="lg:col-span-7 space-y-6">
+                    
+                    <!-- Home Price Input -->
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <label class="text-xs font-bold uppercase tracking-wider text-slate-700">Home Price ($)</label>
+                            <span id="priceDisplay" class="font-bold text-terravia-green text-lg">$850,000</span>
+                        </div>
+                        <input type="range" id="calcPrice" min="100000" max="3000000" step="25000" value="850000" oninput="calculateMortgage()" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-terravia-green">
+                        <div class="flex justify-between text-[10px] text-slate-400 mt-1">
+                            <span>$100,000</span>
+                            <span>$3,000,000</span>
+                        </div>
+                    </div>
+
+                    <!-- Down Payment Input -->
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <label class="text-xs font-bold uppercase tracking-wider text-slate-700">Down Payment (%)</label>
+                            <span id="downDisplay" class="font-bold text-terravia-green text-lg">20% ($170,000)</span>
+                        </div>
+                        <input type="range" id="calcDown" min="5" max="50" step="1" value="20" oninput="calculateMortgage()" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-terravia-green">
+                        <div class="flex justify-between text-[10px] text-slate-400 mt-1">
+                            <span>5%</span>
+                            <span>50%</span>
+                        </div>
+                    </div>
+
+                    <!-- Interest Rate & Loan Term -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Interest Rate (%)</label>
+                            <div class="relative">
+                                <input type="number" id="calcRate" value="6.5" step="0.1" min="1" max="15" oninput="calculateMortgage()" class="w-full bg-gray-50 border border-gray-300 rounded-lg px-4 py-2.5 font-bold text-slate-800 text-sm focus:ring-2 focus:ring-terravia-gold outline-none">
+                                <span class="absolute right-3 top-2.5 text-slate-400 text-sm">%</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Loan Term (Years)</label>
+                            <select id="calcTerm" onchange="calculateMortgage()" class="w-full bg-gray-50 border border-gray-300 rounded-lg px-4 py-2.5 font-bold text-slate-800 text-sm focus:ring-2 focus:ring-terravia-gold outline-none">
+                                <option value="30">30 Years Fixed</option>
+                                <option value="20">20 Years Fixed</option>
+                                <option value="15">15 Years Fixed</option>
+                                <option value="10">10 Years Fixed</option>
+                            </select>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- LIVE OUTPUT DISPLAY -->
+                <div class="lg:col-span-5 bg-terravia-green text-white p-8 rounded-2xl flex flex-col justify-between shadow-2xl relative overflow-hidden border border-terravia-gold/20">
+                    <div class="relative z-10">
+                        <span class="text-xs uppercase font-bold text-terravia-gold tracking-widest block mb-1">Estimated Monthly Payment</span>
+                        <div id="monthlyPaymentDisplay" class="text-4xl sm:text-5xl font-extrabold text-white mb-6">
+                            $4,298 <span class="text-xs font-normal text-gray-300">/ mo</span>
+                        </div>
+
+                        <div class="space-y-3 pt-4 border-t border-white/10 text-xs">
+                            <div class="flex justify-between items-center">
+                                <span class="flex items-center text-gray-300"><span class="w-2.5 h-2.5 rounded-full bg-terravia-gold mr-2"></span>Principal & Interest</span>
+                                <span id="breakdownPI" class="font-bold text-white">$4,298</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="flex items-center text-gray-300"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400 mr-2"></span>Est. Property Tax</span>
+                                <span id="breakdownTax" class="font-bold text-white">$708</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="flex items-center text-gray-300"><span class="w-2.5 h-2.5 rounded-full bg-amber-200 mr-2"></span>Home Insurance</span>
+                                <span id="breakdownIns" class="font-bold text-white">$280</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 relative z-10 pt-4 border-t border-white/10">
+                        <button onclick="openModal('consultationModal')" class="w-full bg-terravia-gold hover:bg-terravia-goldHover text-terravia-greenDark font-bold py-3 rounded-xl transition text-xs uppercase tracking-wider text-center">
+                            Get Pre-Approved Now
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION E: SOCIAL PROOF / REVIEWS -->
+    <section class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-terravia-gold font-bold text-xs uppercase tracking-widest block mb-2">Testimonials</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-terravia-green tracking-tight">
+                    What Our Clients Say
+                </h2>
+                <p class="text-slate-600 mt-2 text-base">
+                    We pride ourselves on exceptional service, uncompromising integrity, and outstanding results.
+                </p>
+            </div>
+
+            <!-- 3 TESTIMONIAL CARDS -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 flex flex-col justify-between relative shadow-sm hover:shadow-md transition">
+                    <div>
+                        <div class="text-terravia-gold flex space-x-1 mb-4 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <!-- PLACEHOLDER REVIEW TEXT -->
+                        <p class="text-slate-700 italic text-sm leading-relaxed mb-6">
+                            "Terravia handled our complex transaction with complete professionalism. Their market insights allowed us to secure our dream suburban villa below list price!"
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-4 border-t border-gray-200 pt-4">
+                        <div class="w-10 h-10 rounded-full bg-terravia-green text-terravia-gold flex items-center justify-center font-bold text-sm">
+                            MA
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">Marcus & Alicia Vance</h4>
+                            <!-- PLACEHOLDER CLIENT ROLE -->
+                            <p class="text-xs text-slate-500">Homeowners, Grandview</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 flex flex-col justify-between relative shadow-sm hover:shadow-md transition">
+                    <div>
+                        <div class="text-terravia-gold flex space-x-1 mb-4 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <!-- PLACEHOLDER REVIEW TEXT -->
+                        <p class="text-slate-700 italic text-sm leading-relaxed mb-6">
+                            "Outstanding attention to detail and market knowledge. They elevated our home search experience from stressful to seamless."
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-4 border-t border-gray-200 pt-4">
+                        <div class="w-10 h-10 rounded-full bg-terravia-green text-terravia-gold flex items-center justify-center font-bold text-sm">
+                            DR
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">Dr. Robert Chen</h4>
+                            <!-- PLACEHOLDER CLIENT ROLE -->
+                            <p class="text-xs text-slate-500">Satisfied Executive Buyer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 flex flex-col justify-between relative shadow-sm hover:shadow-md transition">
+                    <div>
+                        <div class="text-terravia-gold flex space-x-1 mb-4 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <!-- PLACEHOLDER REVIEW TEXT -->
+                        <p class="text-slate-700 italic text-sm leading-relaxed mb-6">
+                            "Smooth process from start to finish. Truly elevating real estate standards in every way. Our commercial listing sold in under 18 days!"
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-4 border-t border-gray-200 pt-4">
+                        <div class="w-10 h-10 rounded-full bg-terravia-green text-terravia-gold flex items-center justify-center font-bold text-sm">
+                            EL
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">Elena Laurent</h4>
+                            <!-- PLACEHOLDER CLIENT ROLE -->
+                            <p class="text-xs text-slate-500">Property Owner & Developer</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION F: ABOUT TERRAVIA & SERVICES OFFERED -->
+    <section id="about" class="py-24 bg-terravia-green text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <div>
+                    <span class="text-terravia-gold font-bold text-xs uppercase tracking-widest block mb-2">About Terravia Services Limited</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-6 leading-tight">
+                        Setting the Benchmark for Real Estate Excellence
+                    </h2>
+                    <p class="text-gray-200 text-base leading-relaxed mb-6 font-light">
+                        At <strong class="text-terravia-gold font-semibold">Terravia Services Limited</strong>, we believe real estate goes beyond simple property transactions. It is about crafting enduring investments, securing legacy assets, and elevating lifestyles.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-8 font-light">
+                        Our multi-disciplinary team brings decades of combined expertise across residential acquisitions, luxury sales marketing, commercial advisory, and asset management.
+                    </p>
+
+                    <!-- SERVICES OVERVIEW LIST -->
+                    <div class="space-y-4">
+                        <div class="p-4 bg-terravia-greenLight/60 rounded-xl border border-terravia-gold/20 flex items-start space-x-4">
+                            <i class="fa-solid fa-house-user text-terravia-gold text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-white text-base">Buyer Representation</h4>
+                                <p class="text-xs text-gray-300 mt-1">Tailored search strategies, off-market deal access, and skilled negotiation.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 bg-terravia-greenLight/60 rounded-xl border border-terravia-gold/20 flex items-start space-x-4">
+                            <i class="fa-solid fa-chart-pie text-terravia-gold text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-white text-base">Listing & Sales Advisory</h4>
+                                <p class="text-xs text-gray-300 mt-1">High-impact multi-channel marketing designed to maximize sale price.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 bg-terravia-greenLight/60 rounded-xl border border-terravia-gold/20 flex items-start space-x-4">
+                            <i class="fa-solid fa-city text-terravia-gold text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-white text-base">Commercial Property Management</h4>
+                                <p class="text-xs text-gray-300 mt-1">Comprehensive portfolio yield enhancement and tenant management.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KEY DIFFERENTIATORS GRID -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="bg-white/5 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-terravia-gold/50 transition">
+                        <div class="w-12 h-12 bg-terravia-gold/20 text-terravia-gold rounded-xl flex items-center justify-center font-bold text-xl mb-4">
+                            <i class="fa-solid fa-compass"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-white mb-2">Market Expertise</h3>
+                        <p class="text-xs text-gray-300 leading-relaxed">
+                            Deep local knowledge coupled with macro-economic data insights to guide high-value decisions.
+                        </p>
+                    </div>
+
+                    <div class="bg-white/5 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-terravia-gold/50 transition">
+                        <div class="w-12 h-12 bg-terravia-gold/20 text-terravia-gold rounded-xl flex items-center justify-center font-bold text-xl mb-4">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-white mb-2">Uncompromising Integrity</h3>
+                        <p class="text-xs text-gray-300 leading-relaxed">
+                            Complete transparency, fiduciary commitment, and discretion in every client relationship.
+                        </p>
+                    </div>
+
+                    <div class="bg-white/5 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-terravia-gold/50 transition">
+                        <div class="w-12 h-12 bg-terravia-gold/20 text-terravia-gold rounded-xl flex items-center justify-center font-bold text-xl mb-4">
+                            <i class="fa-solid fa-bullhorn"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-white mb-2">Premium Marketing</h3>
+                        <p class="text-xs text-gray-300 leading-relaxed">
+                            Cinematic virtual tours, 3D floor plans, and targeted global buyer syndication networks.
+                        </p>
+                    </div>
+
+                    <div class="bg-white/5 backdrop-blur-md p-6 rounded-2xl border border-white/10 hover:border-terravia-gold/50 transition">
+                        <div class="w-12 h-12 bg-terravia-gold/20 text-terravia-gold rounded-xl flex items-center justify-center font-bold text-xl mb-4">
+                            <i class="fa-solid fa-handshake"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-white mb-2">White-Glove Support</h3>
+                        <p class="text-xs text-gray-300 leading-relaxed">
+                            Dedicated relationship managers available at every step from discovery through closing.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION H: FOOTER & MANDATORY LEGAL COMPLIANCE -->
+    <footer class="bg-terravia-greenDark text-gray-300 pt-16 pb-8 border-t border-terravia-green/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-16">
+                
+                <!-- LEFT COLUMN: LOGO & BIO -->
+                <div class="space-y-4">
+                    <!-- LOGO PLACEHOLDER IN FOOTER -->
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-terravia-green rounded-lg flex items-center justify-center text-terravia-gold font-bold text-lg border border-terravia-gold">
+                            <i class="fa-solid fa-building-columns"></i>
+                        </div>
+                        <div>
+                            <span class="text-xl font-extrabold text-white tracking-tight uppercase block leading-none">TERRAVIA</span>
+                            <span class="text-[9px] font-semibold text-terravia-gold uppercase tracking-widest">SERVICES LIMITED</span>
+                        </div>
+                    </div>
+
+                    <p class="text-xs text-gray-400 leading-relaxed font-light">
+                        Elevating real estate standards through unmatched market mastery, bespoke advisory services, and dedicated client partnerships.
+                    </p>
+
+                    <p class="text-xs text-terravia-gold italic font-medium">
+                        "Elevating Real Estate Standards"
+                    </p>
+                </div>
+
+                <!-- MIDDLE COLUMN 1: QUICK LINKS -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4 border-b border-gray-800 pb-2">Quick Links</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#home" class="hover:text-terravia-gold transition">Home Overview</a></li>
+                        <li><a href="#listings" class="hover:text-terravia-gold transition">Exclusive Property Listings</a></li>
+                        <li><a href="#sell" class="hover:text-terravia-gold transition">Free Home Valuation</a></li>
+                        <li><a href="#calculator" class="hover:text-terravia-gold transition">Mortgage Payment Calculator</a></li>
+                        <li><a href="#about" class="hover:text-terravia-gold transition">About Terravia Services</a></li>
+                    </ul>
+                </div>
+
+                <!-- MIDDLE COLUMN 2: FEATURED COMMUNITIES -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4 border-b border-gray-800 pb-2">Featured Neighborhoods</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <!-- PLACEHOLDER: Custom neighborhood names -->
+                        <li><a href="#listings" class="hover:text-terravia-gold transition">Suburban Heights Estates</a></li>
+                        <li><a href="#listings" class="hover:text-terravia-gold transition">Downtown Executive Towers</a></li>
+                        <li><a href="#listings" class="hover:text-terravia-gold transition">Greenway Valley Community</a></li>
+                        <li><a href="#listings" class="hover:text-terravia-gold transition">Bayview Ridge Waterfront</a></li>
+                    </ul>
+                </div>
+
+                <!-- RIGHT COLUMN: CONTACT INFORMATION -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4 border-b border-gray-800 pb-2">Contact Us</h4>
+                    <ul class="space-y-3 text-xs">
+                        <!-- PLACEHOLDER: Physical Address -->
+                        <li class="flex items-start space-x-3">
+                            <i class="fa-solid fa-location-dot text-terravia-gold mt-0.5"></i>
+                            <span>Dezan Shopping Plaza Along World Bank Area A, Owerri Imo State</span>
+                        </li>
+                        <!-- PLACEHOLDER: Phone number -->
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-phone text-terravia-gold"></i>
+                            <span>+234 803 9559 760</span>
+                            <span>+234 802 7926 510</span>
+                        </li>
+                        <!-- PLACEHOLDER: Email address -->
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-envelope text-terravia-gold"></i>
+                            <span>terraviaservices@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- BOTTOM BAR & MANDATORY LEGAL COMPLIANCE -->
+            <div class="pt-8 border-t border-gray-800 text-xs text-gray-400 space-y-4">
+                
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    
+                    <!-- EQUAL HOUSING OPPORTUNITY & BROKERAGE DETAILS -->
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 border border-gray-600 flex items-center justify-center rounded text-terravia-gold font-bold text-base" title="Equal Housing Opportunity">
+                            <i class="fa-solid fa-house"></i>
+                        </div>
+                        <div>
+                            <span class="text-gray-300 font-semibold block text-xs">Equal Housing Opportunity</span>
+                            <!-- PLACEHOLDER: License & Brokerage Information -->
+                            <span class="text-[10px] text-gray-400">Brokerage License #: 943350</span>
+                        </div>
+                    </div>
+
+                    <!-- LEGAL LINKS -->
+                    <div class="flex flex-wrap justify-center gap-4 text-xs">
+                        <!-- PLACEHOLDER LINKS FOR POLICIES -->
+                        <a href="#" class="hover:text-terravia-gold transition">Privacy Policy</a>
+                        <span>|</span>
+                        <a href="#" class="hover:text-terravia-gold transition">Terms of Service</a>
+                        <span>|</span>
+                        <a href="#" class="hover:text-terravia-gold transition">ADA Compliance Statement</a>
+                    </div>
+                </div>
+
+                <!-- COPYRIGHT -->
+                <div class="text-center text-[11px] text-gray-400 pt-4 border-t border-gray-900">
+                    Copyright &copy; 2026 Terravia Services Limited. All rights reserved. Designed for excellence.
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL 1: CONSULTATION SCHEDULE MODAL -->
+    <div id="consultationModal" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 relative shadow-2xl border border-terravia-gold/30">
+            <button onclick="closeModal('consultationModal')" class="absolute top-4 right-4 text-slate-400 hover:text-slate-800 text-xl font-bold p-1">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 class="text-2xl font-bold text-terravia-green mb-1">Schedule Advisory Consultation</h3>
+            <p class="text-xs text-slate-500 mb-6">Speak directly with a senior Terravia real estate advisor.</p>
+
+            <form onsubmit="handleConsultationSubmit(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Full Name *</label>
+                    <input type="text" required placeholder="John Doe" class="w-full bg-gray-50 border border-gray-300 rounded-lg px-4 py-2.5 text-sm focus:ring-2 focus:ring-terravia-gold outline-none">
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Email *</label>
+                        <input type="email" required placeholder="john@example.com" class="w-full bg-gray-50 border border-gray-300 rounded-lg px-4 py-2.5 text-sm focus:ring-2 focus:ring-terravia-gold outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Phone *</label>
+                        <input type="tel" required placeholder="(555) 000-0000" class="w-full bg-gray-50 border border-gray-300 rounded-lg px-4 py-2.5 text-sm focus:ring-2 focus:ring-terravia-gold outline-none">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Service Interest</label>
+                    <select class="w-full bg-gray-50 border border-gray-300 rounded-lg px-4 py-2.5 text-sm focus:ring-2 focus:ring-terravia-gold outline-none">
+                        <option>Buying a Luxury Property</option>
+                        <option>Selling / Listing Property</option>
+                        <option>Commercial Property Advisory</option>
+                        <option>Portfolio Management</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full bg-terravia-green hover:bg-terravia-greenLight text-white font-bold py-3 rounded-xl transition shadow-md">
+                    Confirm Schedule Request
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL 2: PROPERTY DETAIL QUICK VIEW -->
+    <div id="propertyModal" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal('propertyModal')" class="absolute top-4 right-4 text-slate-400 hover:text-slate-800 text-2xl font-bold p-1">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="modalPropertyContent">
+                <!-- Dynamically populated via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        
+        // Property Data Mock Store
+        const propertiesData = [
+            {
+                id: 1,
+                title: "Modern Suburban Villa",
+                type: "Villa",
+                price: "$850,000",
+                rawPrice: 850000,
+                location: "1422 Oakridge Lane, Grandview",
+                beds: 4,
+                baths: 3.5,
+                sqft: "3,200",
+                img: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+                description: "An architectural masterpiece nestled in the tranquil neighborhood of Grandview. Features double-height living rooms, designer kitchen with quartz countertops, manicured garden, and smart home automation."
+            },
+            {
+                id: 2,
+                title: "Downtown Executive Penthouse",
+                type: "Penthouse",
+                price: "$1,200,000",
+                rawPrice: 1200000,
+                location: "88 Skyline Blvd, Suite 4200",
+                beds: 3,
+                baths: 3,
+                sqft: "2,400",
+                img: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
+                description: "Panoramic city skyline views from floor-to-ceiling windows. Private elevator access, wrap-around terrace, bespoke wine cellar, and 24/7 concierge services by Terravia."
+            },
+            {
+                id: 3,
+                title: "Contemporary Family Residence",
+                type: "Residence",
+                price: "$550,000",
+                rawPrice: 550000,
+                location: "504 Meadowbrook Way, Suburbia",
+                beds: 3,
+                baths: 2,
+                sqft: "1,850",
+                img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+                description: "Perfectly designed for modern family living with energy-efficient solar features, open concept layout, spacious backyard, and proximity to top-tier schools."
+            }
+        ];
+
+        
+        // Tab switching Buy | Rent
+        let currentTab = 'buy';
+        function switchSearchTab(tab) {
+            currentTab = tab;
+            const tabBuy = document.getElementById('tabBuy');
+            const tabRent = document.getElementById('tabRent');
+
+            if (tab === 'buy') {
+                tabBuy.className = "px-6 py-2 rounded-lg font-bold text-sm transition-all duration-200 bg-terravia-green text-white shadow-md";
+                tabRent.className = "px-6 py-2 rounded-lg font-semibold text-sm transition-all duration-200 text-slate-600 hover:text-terravia-green hover:bg-gray-100";
+            } else {
+                tabRent.className = "px-6 py-2 rounded-lg font-bold text-sm transition-all duration-200 bg-terravia-green text-white shadow-md";
+                tabBuy.className = "px-6 py-2 rounded-lg font-semibold text-sm transition-all duration-200 text-slate-600 hover:text-terravia-green hover:bg-gray-100";
+            }
+        }
+
+        // Hero Search Handler
+        function handleHeroSearch(e) {
+            e.preventDefault();
+            const location = document.getElementById('searchLocation').value;
+            const type = document.getElementById('searchType').value;
+            const price = document.getElementById('searchPrice').value;
+
+            // Scroll to listings section
+            const listingsSec = document.getElementById('listings');
+            listingsSec.scrollIntoView({ behavior: 'smooth' });
+
+            // Apply quick filter on cards
+            filterProperties(type || 'all');
+        }
+
+        // Filter Grid Properties
+        function filterProperties(category) {
+            const cards = document.querySelectorAll('.property-card');
+            const filterBtns = document.querySelectorAll('.property-filter-btn');
+
+            filterBtns.forEach(btn => {
+                if(btn.innerText.toLowerCase().includes(category.toLowerCase()) || (category === 'all' && btn.innerText === 'All')) {
+                    btn.classList.remove('bg-gray-100', 'text-slate-700');
+                    btn.classList.add('bg-terravia-green', 'text-white');
+                } else {
+                    btn.classList.remove('bg-terravia-green', 'text-white');
+                    btn.classList.add('bg-gray-100', 'text-slate-700');
+                }
+            });
+
+            cards.forEach(card => {
+                const cardType = card.getAttribute('data-type');
+                if (category === 'all' || cardType === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        
+        // Mortgage Calculator Formula
+        function calculateMortgage() {
+            const price = parseFloat(document.getElementById('calcPrice').value);
+            const downPercent = parseFloat(document.getElementById('calcDown').value);
+            const rate = parseFloat(document.getElementById('calcRate').value) / 100 / 12;
+            const termYears = parseInt(document.getElementById('calcTerm').value);
+            const totalPayments = termYears * 12;
+
+            const downAmount = (price * downPercent) / 100;
+            const principal = price - downAmount;
+
+            // UI Display updates
+            document.getElementById('priceDisplay').innerText = '$' + price.toLocaleString();
+            document.getElementById('downDisplay').innerText = downPercent + '% ($' + downAmount.toLocaleString() + ')';
+
+            // Monthly calculation
+            let monthlyPI = 0;
+            if (rate > 0) {
+                monthlyPI = (principal * rate * Math.pow(1 + rate, totalPayments)) / (Math.pow(1 + rate, totalPayments) - 1);
+            } else {
+                monthlyPI = principal / totalPayments;
+            }
+
+            const estimatedTax = (price * 0.01) / 12; // ~1% annual tax
+            const estimatedInsurance = (price * 0.004) / 12; // ~0.4% insurance
+            const grandTotal = Math.round(monthlyPI + estimatedTax + estimatedInsurance);
+
+            document.getElementById('monthlyPaymentDisplay').innerHTML = '$' + grandTotal.toLocaleString() + ' <span class="text-xs font-normal text-gray-300">/ mo</span>';
+            document.getElementById('breakdownPI').innerText = '$' + Math.round(monthlyPI).toLocaleString();
+            document.getElementById('breakdownTax').innerText = '$' + Math.round(estimatedTax).toLocaleString();
+            document.getElementById('breakdownIns').innerText = '$' + Math.round(estimatedInsurance).toLocaleString();
+        }
+
+        
+        // Valuation Form Handler
+        function handleValuationSubmit(e) {
+            e.preventDefault();
+            document.getElementById('valuationSuccess').classList.remove('hidden');
+            document.getElementById('valuationForm').reset();
+        }
+
+        // Modal Controllers
+        function openModal(id) {
+            document.getElementById(id).classList.remove('hidden');
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.add('hidden');
+        }
+
+        function openPropertyModal(propId) {
+            const item = propertiesData.find(p => p.id === propId);
+            if (!item) return;
+
+            const container = document.getElementById('modalPropertyContent');
+            container.innerHTML = `
+                <img src="${item.img}" alt="${item.title}" class="w-full h-72 object-cover rounded-xl mb-6">
+                <span class="text-xs font-bold text-terravia-gold uppercase tracking-wider">${item.type} • For Sale</span>
+                <h3 class="text-2xl font-bold text-slate-900 mt-1">${item.title}</h3>
+                <p class="text-terravia-green font-extrabold text-2xl my-2">${item.price}</p>
+                <p class="text-xs text-slate-500 mb-4 flex items-center">
+                    <i class="fa-solid fa-location-dot text-terravia-green mr-1.5"></i> ${item.location}
+                </p>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 font-light">${item.description}</p>
+                
+                <div class="grid grid-cols-3 gap-4 p-4 bg-gray-50 rounded-xl mb-6 text-center text-xs font-semibold">
+                    <div><span class="text-gray-400 block text-[10px] uppercase">Bedrooms</span>${item.beds} Beds</div>
+                    <div><span class="text-gray-400 block text-[10px] uppercase">Bathrooms</span>${item.baths} Baths</div>
+                    <div><span class="text-gray-400 block text-[10px] uppercase">Area</span>${item.sqft} sqft</div>
+                </div>
+
+                <button onclick="closeModal('propertyModal'); openModal('consultationModal')" class="w-full bg-terravia-green hover:bg-terravia-greenLight text-white font-bold py-3.5 rounded-xl transition">
+                    Inquire About This Property
+                </button>
+            `;
+
+            openModal('propertyModal');
+        }
+
+        function handleConsultationSubmit(e) {
+            e.preventDefault();
+            closeModal('consultationModal');
+            alertMessage('Your consultation request has been logged! A Terravia representative will reach out promptly.');
+        }
+
+        function alertMessage(msg) {
+            const toast = document.createElement('div');
+            toast.className = 'fixed bottom-6 right-6 bg-terravia-green text-white px-6 py-4 rounded-xl shadow-2xl z-50 flex items-center space-x-3 border border-terravia-gold';
+            toast.innerHTML = `<i class="fa-solid fa-circle-check text-terravia-gold text-lg"></i><span class="text-sm font-semibold">${msg}</span>`;
+            document.body.appendChild(toast);
+            setTimeout(() => toast.remove(), 4000);
+        }
+
+        
+        // Mobile Navigation Toggle
+        const mobileBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuIcon = document.getElementById('menuIcon');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.className = 'fa-solid fa-bars text-2xl';
+            } else {
+                menuIcon.className = 'fa-solid fa-xmark text-2xl';
+            }
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.className = 'fa-solid fa-bars text-2xl';
+            });
+        });
+
+        // Initialize default mortgage calculation on page load
+        window.onload = function() {
+            calculateMortgage();
+        };
+    </script>
+</body>
+</html>
