@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Terravia Services Limited | Elevating Real Estate Standards</title>
+    <link rel="icon" type="image/jpeg" href="media/logo.jpeg">
     
     <!-- Google Fonts: Plus Jakarta Sans & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -83,7 +84,7 @@
             <div class="flex items-center space-x-6">
                 <!-- PLACEHOLDER: Contact phone number -->
                 <span class="flex items-center space-x-2"><i class="fa-solid fa-phone text-terravia-gold"></i> <span>+234 803 9559 760</span></span>
-                <span class="flex items-center space-x-2"><i class="fa-solid fa-phone text-terravia-gold"></i> <span>+234 802 7926 510</span></span>
+                <span class="flex items-center space-x-2"><i class="fa-solid fa-phone text-terravia-gold"></i> <span>+234 802 7916 510</span></span>
                 <!-- PLACEHOLDER: Contact email address -->
                 <span class="hidden sm:flex items-center space-x-2"><i class="fa-solid fa-envelope text-terravia-gold"></i> <span>terraviaservices@gmail.com</span></span>
             </div>
@@ -111,7 +112,7 @@
                 <!-- <img src="assets/images/terravia-logo.png" alt="Terravia Logo" class="h-12"> -->
                 <!-- ========================================================================= -->
                 <a href="#home" class="flex items-center space-x-3 group">
-                    <img src="Logo.png" alt="Terravia Services Limited" class="h-14 w-auto">
+                    <img src="media/logo.jpeg" alt="Terravia Services Limited" class="h-14 w-auto object-contain">
                     <div class="flex flex-col">
                         <span class="text-2xl font-extrabold text-terravia-green tracking-tight uppercase leading-none">
                             TERRAVIA
@@ -129,6 +130,7 @@
                     <a href="#neighborhoods" class="hover:text-terravia-green transition duration-150 py-2 border-b-2 border-transparent hover:border-terravia-gold">Neighborhoods</a>
                     <a href="#sell" class="hover:text-terravia-green transition duration-150 py-2 border-b-2 border-transparent hover:border-terravia-gold">Sell Your Home</a>
                     <a href="#about" class="hover:text-terravia-green transition duration-150 py-2 border-b-2 border-transparent hover:border-terravia-gold">About Us</a>
+                    <a href="#promotions" class="hover:text-terravia-green transition duration-150 py-2 border-b-2 border-transparent hover:border-terravia-gold">Promotions</a>
                     <a href="#calculator" class="hover:text-terravia-green transition duration-150 py-2 border-b-2 border-transparent hover:border-terravia-gold">Mortgage Tool</a>
                 </nav>
 
@@ -156,6 +158,7 @@
             <a href="#neighborhoods" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-terravia-cream hover:text-terravia-green">Neighborhoods</a>
             <a href="#sell" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-terravia-cream hover:text-terravia-green">Sell Your Home</a>
             <a href="#about" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-terravia-cream hover:text-terravia-green">About Us</a>
+            <a href="#promotions" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-terravia-cream hover:text-terravia-green">Promotions</a>
             <a href="#calculator" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-terravia-cream hover:text-terravia-green">Mortgage Calculator</a>
             <div class="pt-2">
                 <button onclick="openModal('consultationModal')" class="w-full bg-terravia-green text-white py-3 rounded-lg font-semibold text-center flex items-center justify-center space-x-2">
@@ -220,25 +223,25 @@
                             <i class="fa-solid fa-location-dot absolute left-3 top-3.5 text-terravia-green"></i>
                             <select id="searchLocation" class="w-full bg-gray-50 border border-gray-300 rounded-lg pl-9 pr-4 py-2.5 text-sm font-medium focus:ring-2 focus:ring-terravia-gold focus:border-terravia-green focus:outline-none">
                                 <option value="">All Locations</option>
-                                <option value="Suburban Villa">Suburban Heights</option>
-                                <option value="Downtown Penthouse">Downtown Core</option>
-                                <option value="Contemporary Family">Greenway Estate</option>
-                                <option value="Waterfront">Bayview Ridge</option>
+                                <option value="Katampe Main">Katampe Main</option>
+                                <option value="Katampe Extension">Katampe Extension</option>
+                                <option value="Guzape">Guzape</option>
+                                <option value="Wuse 2">Wuse 2</option>
+                                <option value="Maitama">Maitama (Aso Drive)</option>
+                                <option value="Dawaki">Dawaki (Pirotti Estate)</option>
                             </select>
                         </div>
                     </div>
 
                     <!-- Property Type -->
                     <div>
-                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Property Type</label>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Listing Status</label>
                         <div class="relative">
                             <i class="fa-solid fa-house-chimney absolute left-3 top-3.5 text-terravia-green"></i>
                             <select id="searchType" class="w-full bg-gray-50 border border-gray-300 rounded-lg pl-9 pr-4 py-2.5 text-sm font-medium focus:ring-2 focus:ring-terravia-gold focus:border-terravia-green focus:outline-none">
-                                <option value="">All Types</option>
-                                <option value="Villa">Single Family Villa</option>
-                                <option value="Penthouse">Executive Penthouse</option>
-                                <option value="Residence">Family Residence</option>
-                                <option value="Commercial">Commercial / Office</option>
+                                <option value="">All Listings</option>
+                                <option value="For Sale">For Sale</option>
+                                <option value="For Rent">For Rent</option>
                             </select>
                         </div>
                     </div>
@@ -250,9 +253,9 @@
                             <i class="fa-solid fa-tag absolute left-3 top-3.5 text-terravia-green"></i>
                             <select id="searchPrice" class="w-full bg-gray-50 border border-gray-300 rounded-lg pl-9 pr-4 py-2.5 text-sm font-medium focus:ring-2 focus:ring-terravia-gold focus:border-terravia-green focus:outline-none">
                                 <option value="">Any Price</option>
-                                <option value="500000">$0 - $600,000</option>
-                                <option value="1000000">$600,000 - $1,000,000</option>
-                                <option value="1500000">$1,000,000+</option>
+                                <option value="60000000">₦0 - ₦60,000,000</option>
+                                <option value="160000000">₦60,000,000 - ₦160,000,000</option>
+                                <option value="1200000000">₦160,000,000+</option>
                             </select>
                         </div>
                     </div>
@@ -270,7 +273,7 @@
             <!-- KEY STATS STRIP -->
             <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto border-t border-white/10 pt-8">
                 <div>
-                    <p class="text-3xl font-extrabold text-terravia-gold">$450M+</p>
+                    <p class="text-3xl font-extrabold text-terravia-gold">₦2B+</p>
                     <p class="text-xs text-gray-300 font-light mt-1 uppercase tracking-wider">Properties Sold</p>
                 </div>
                 <div>
@@ -304,56 +307,51 @@
                         Handpicked luxury homes and investment opportunities managed exclusively by Terravia Services Limited.
                     </p>
                 </div>
-                <div class="mt-4 md:mt-0 flex space-x-2">
+                <div class="mt-4 md:mt-0 flex flex-wrap gap-2">
                     <button onclick="filterProperties('all')" class="property-filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-terravia-green text-white active-filter">All</button>
-                    <button onclick="filterProperties('Villa')" class="property-filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-gray-100 text-slate-700 hover:bg-gray-200">Villas</button>
-                    <button onclick="filterProperties('Penthouse')" class="property-filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-gray-100 text-slate-700 hover:bg-gray-200">Penthouses</button>
-                    <button onclick="filterProperties('Residence')" class="property-filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-gray-100 text-slate-700 hover:bg-gray-200">Residences</button>
+                    <button onclick="filterProperties('For Sale')" class="property-filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-gray-100 text-slate-700 hover:bg-gray-200">For Sale</button>
+                    <button onclick="filterProperties('For Rent')" class="property-filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-gray-100 text-slate-700 hover:bg-gray-200">For Rent</button>
                 </div>
             </div>
 
             <!-- CARDS CONTAINER -->
             <div id="listingsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 
-                <!-- PROPERTY CARD 1 -->
-                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover flex flex-col" data-type="Villa" data-price="850000">
+                <!-- PROPERTY CARD 1: KATAMPE MAIN -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover flex flex-col" data-type="For Sale" data-price="160000000">
                     <div class="relative h-64 overflow-hidden group">
-                        <!-- PLACEHOLDER: Modern Suburban Villa Image -->
-                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80" 
-                             alt="Modern Suburban Villa" 
-                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                             onerror="this.src='https://placehold.co/800x600/0C3B2E/FFFFFF?text=Modern+Suburban+Villa'">
+                        <video class="w-full h-full object-cover" src="media/katampe-main.mp4" poster="media/katampe-main-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
                         <div class="absolute top-4 left-4 bg-terravia-green text-terravia-gold text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-md">
                             For Sale
                         </div>
                         <div class="absolute top-4 right-4 bg-black/60 backdrop-blur-md text-white text-xs px-2.5 py-1 rounded-md font-medium">
-                            <i class="fa-solid fa-camera mr-1"></i> 12 Photos
+                            <i class="fa-solid fa-video mr-1"></i> Video Tour
                         </div>
                         <div class="absolute bottom-4 left-4 text-white font-extrabold text-2xl drop-shadow-md">
-                            $850,000
+                            ₦160,000,000
                         </div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
-                            <span class="text-xs font-semibold text-terravia-gold uppercase tracking-wider">Suburban Heights</span>
-                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">Modern Suburban Villa</h3>
+                            <span class="text-xs font-semibold text-terravia-gold uppercase tracking-wider">Katampe Main, Abuja</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">Newly Built 3-Bedroom Apartment</h3>
                             <p class="text-xs text-slate-500 mb-4 flex items-center">
-                                <i class="fa-solid fa-location-dot text-terravia-green mr-1.5"></i> 1422 Oakridge Lane, Grandview
+                                <i class="fa-solid fa-location-dot text-terravia-green mr-1.5"></i> Katampe Main, Abuja &mdash; First Floor
                             </p>
-                            
+
                             <!-- SPECS GRID -->
                             <div class="grid grid-cols-3 gap-2 py-3 border-y border-gray-100 text-xs font-medium text-slate-600 mb-6">
                                 <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
                                     <span class="text-slate-400 text-[10px] uppercase">Bedrooms</span>
-                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bed text-terravia-green mr-1"></i> 4 Beds</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bed text-terravia-green mr-1"></i> 3 Beds</span>
                                 </div>
                                 <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
                                     <span class="text-slate-400 text-[10px] uppercase">Bathrooms</span>
-                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bath text-terravia-green mr-1"></i> 3.5 Baths</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bath text-terravia-green mr-1"></i> All Ensuite</span>
                                 </div>
                                 <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
-                                    <span class="text-slate-400 text-[10px] uppercase">Area</span>
-                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-ruler-combined text-terravia-green mr-1"></i> 3,200 sqft</span>
+                                    <span class="text-slate-400 text-[10px] uppercase">Broker Fee</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-percent text-terravia-green mr-1"></i> 5%</span>
                                 </div>
                             </div>
                         </div>
@@ -365,45 +363,43 @@
                     </div>
                 </div>
 
-                <!-- PROPERTY CARD 2 -->
-                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover flex flex-col" data-type="Penthouse" data-price="1200000">
+                <!-- PROPERTY CARD 2: GUZAPE -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover flex flex-col" data-type="For Rent" data-price="60000000">
                     <div class="relative h-64 overflow-hidden group">
-                        <!-- PLACEHOLDER: Downtown Penthouse Image -->
-                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" 
-                             alt="Downtown Executive Penthouse" 
-                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                             onerror="this.src='https://placehold.co/800x600/0C3B2E/FFFFFF?text=Downtown+Penthouse'">
+                        <img src="media/guzape.jpeg"
+                             alt="Guzape Smart Duplex, Abuja"
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute top-4 left-4 bg-terravia-green text-terravia-gold text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-md">
-                            For Sale
+                            For Rent
                         </div>
                         <div class="absolute top-4 right-4 bg-black/60 backdrop-blur-md text-white text-xs px-2.5 py-1 rounded-md font-medium">
-                            <i class="fa-solid fa-camera mr-1"></i> 18 Photos
+                            <i class="fa-solid fa-camera mr-1"></i> Photos
                         </div>
                         <div class="absolute bottom-4 left-4 text-white font-extrabold text-2xl drop-shadow-md">
-                            $1,200,000
+                            ₦60,000,000/yr
                         </div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
-                            <span class="text-xs font-semibold text-terravia-gold uppercase tracking-wider">Downtown Core</span>
-                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">Downtown Executive Penthouse</h3>
+                            <span class="text-xs font-semibold text-terravia-gold uppercase tracking-wider">Guzape, Abuja</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">Exquisite 5-Bedroom Smart Duplex</h3>
                             <p class="text-xs text-slate-500 mb-4 flex items-center">
-                                <i class="fa-solid fa-location-dot text-terravia-green mr-1.5"></i> 88 Skyline Blvd, Suite 4200
+                                <i class="fa-solid fa-location-dot text-terravia-green mr-1.5"></i> Guzape, Abuja
                             </p>
-                            
+
                             <!-- SPECS GRID -->
                             <div class="grid grid-cols-3 gap-2 py-3 border-y border-gray-100 text-xs font-medium text-slate-600 mb-6">
                                 <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
                                     <span class="text-slate-400 text-[10px] uppercase">Bedrooms</span>
-                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bed text-terravia-green mr-1"></i> 3 Beds</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bed text-terravia-green mr-1"></i> 5 Beds</span>
                                 </div>
                                 <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
-                                    <span class="text-slate-400 text-[10px] uppercase">Bathrooms</span>
-                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bath text-terravia-green mr-1"></i> 3 Baths</span>
+                                    <span class="text-slate-400 text-[10px] uppercase">Type</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-house-signal text-terravia-green mr-1"></i> Smart Home</span>
                                 </div>
                                 <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
-                                    <span class="text-slate-400 text-[10px] uppercase">Area</span>
-                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-ruler-combined text-terravia-green mr-1"></i> 2,400 sqft</span>
+                                    <span class="text-slate-400 text-[10px] uppercase">Caution Fee</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-shield text-terravia-green mr-1"></i> ₦3M</span>
                                 </div>
                             </div>
                         </div>
@@ -415,45 +411,41 @@
                     </div>
                 </div>
 
-                <!-- PROPERTY CARD 3 -->
-                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover flex flex-col" data-type="Residence" data-price="550000">
+                <!-- PROPERTY CARD 3: WUSE 2 -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover flex flex-col" data-type="For Rent" data-price="22000000">
                     <div class="relative h-64 overflow-hidden group">
-                        <!-- PLACEHOLDER: Family Residence Image -->
-                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" 
-                             alt="Contemporary Family Residence" 
-                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                             onerror="this.src='https://placehold.co/800x600/0C3B2E/FFFFFF?text=Contemporary+Family+Residence'">
+                        <video class="w-full h-full object-cover" src="media/wuse2.mp4" poster="media/wuse2-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
                         <div class="absolute top-4 left-4 bg-terravia-green text-terravia-gold text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-md">
-                            For Sale
+                            To Let
                         </div>
                         <div class="absolute top-4 right-4 bg-black/60 backdrop-blur-md text-white text-xs px-2.5 py-1 rounded-md font-medium">
-                            <i class="fa-solid fa-camera mr-1"></i> 15 Photos
+                            <i class="fa-solid fa-video mr-1"></i> Video Tour
                         </div>
                         <div class="absolute bottom-4 left-4 text-white font-extrabold text-2xl drop-shadow-md">
-                            $550,000
+                            From ₦2,000,000/yr
                         </div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
-                            <span class="text-xs font-semibold text-terravia-gold uppercase tracking-wider">Greenway Estate</span>
-                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">Contemporary Family Residence</h3>
+                            <span class="text-xs font-semibold text-terravia-gold uppercase tracking-wider">Wuse 2, Abuja</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">Serviced &amp; Furnished Mini Estate</h3>
                             <p class="text-xs text-slate-500 mb-4 flex items-center">
-                                <i class="fa-solid fa-location-dot text-terravia-green mr-1.5"></i> 504 Meadowbrook Way, Suburbia
+                                <i class="fa-solid fa-location-dot text-terravia-green mr-1.5"></i> Wuse 2, Abuja
                             </p>
-                            
+
                             <!-- SPECS GRID -->
                             <div class="grid grid-cols-3 gap-2 py-3 border-y border-gray-100 text-xs font-medium text-slate-600 mb-6">
                                 <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
-                                    <span class="text-slate-400 text-[10px] uppercase">Bedrooms</span>
-                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bed text-terravia-green mr-1"></i> 3 Beds</span>
+                                    <span class="text-slate-400 text-[10px] uppercase">Units</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-building text-terravia-green mr-1"></i> 34 Units</span>
                                 </div>
                                 <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
-                                    <span class="text-slate-400 text-[10px] uppercase">Bathrooms</span>
-                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bath text-terravia-green mr-1"></i> 2 Baths</span>
+                                    <span class="text-slate-400 text-[10px] uppercase">Range</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bed text-terravia-green mr-1"></i> Studio&ndash;5 Bed</span>
                                 </div>
                                 <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
-                                    <span class="text-slate-400 text-[10px] uppercase">Area</span>
-                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-ruler-combined text-terravia-green mr-1"></i> 1,850 sqft</span>
+                                    <span class="text-slate-400 text-[10px] uppercase">Broker Fee</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-percent text-terravia-green mr-1"></i> 20%</span>
                                 </div>
                             </div>
                         </div>
@@ -465,6 +457,185 @@
                     </div>
                 </div>
 
+                <!-- PROPERTY CARD 4: MAITAMA (ASO DRIVE) -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover flex flex-col" data-type="For Rent" data-price="100000000">
+                    <div class="relative h-64 overflow-hidden group">
+                        <video class="w-full h-full object-cover" src="media/maitama-aso-drive.mp4" poster="media/maitama-aso-drive-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+                        <div class="absolute top-4 left-4 bg-terravia-green text-terravia-gold text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-md">
+                            To Let
+                        </div>
+                        <div class="absolute top-4 right-4 bg-black/60 backdrop-blur-md text-white text-xs px-2.5 py-1 rounded-md font-medium">
+                            <i class="fa-solid fa-video mr-1"></i> Video Tour
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white font-extrabold text-2xl drop-shadow-md">
+                            ₦100,000,000/yr
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-semibold text-terravia-gold uppercase tracking-wider">Maitama (Aso Drive), Abuja</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">5-Bedroom Detached Home + 2 Room BQ</h3>
+                            <p class="text-xs text-slate-500 mb-4 flex items-center">
+                                <i class="fa-solid fa-location-dot text-terravia-green mr-1.5"></i> Maitama (Aso Drive), Abuja
+                            </p>
+
+                            <!-- SPECS GRID -->
+                            <div class="grid grid-cols-3 gap-2 py-3 border-y border-gray-100 text-xs font-medium text-slate-600 mb-6">
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Bedrooms</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bed text-terravia-green mr-1"></i> 5 Beds</span>
+                                </div>
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">BQ</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-house text-terravia-green mr-1"></i> 2 Rooms</span>
+                                </div>
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Terms</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-calendar text-terravia-green mr-1"></i> 2 Yrs Upfront</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button onclick="openPropertyModal(4)" class="w-full bg-slate-900 hover:bg-terravia-green text-white font-semibold py-3 rounded-xl transition-all duration-200 flex items-center justify-center space-x-2">
+                            <span>View Property Details</span>
+                            <i class="fa-solid fa-arrow-right text-xs text-terravia-gold"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PROPERTY CARD 5: PIROTTI ESTATE, DAWAKI -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover flex flex-col" data-type="For Sale" data-price="60000000">
+                    <div class="relative h-64 overflow-hidden group">
+                        <img src="media/pirotti-dawaki-flyer.jpeg"
+                             alt="Pirotti Estate, Dawaki"
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-terravia-green text-terravia-gold text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-md">
+                            For Sale
+                        </div>
+                        <div class="absolute top-4 right-4 bg-red-600 text-white text-xs px-2.5 py-1 rounded-md font-bold">
+                            Price Reduced
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white font-extrabold text-2xl drop-shadow-md">
+                            ₦60,000,000
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-semibold text-terravia-gold uppercase tracking-wider">Pirotti Estate, Dawaki</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">2-Bedroom Apartment (New Listing)</h3>
+                            <p class="text-xs text-slate-500 mb-4 flex items-center">
+                                <i class="fa-solid fa-location-dot text-terravia-green mr-1.5"></i> Pirotti Estate, Dawaki, Abuja
+                            </p>
+
+                            <!-- SPECS GRID -->
+                            <div class="grid grid-cols-3 gap-2 py-3 border-y border-gray-100 text-xs font-medium text-slate-600 mb-6">
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Bedrooms</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bed text-terravia-green mr-1"></i> 2 Beds</span>
+                                </div>
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Units Left</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-door-open text-terravia-green mr-1"></i> 2 Flats</span>
+                                </div>
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Broker Fee</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-percent text-terravia-green mr-1"></i> 5%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button onclick="openPropertyModal(5)" class="w-full bg-slate-900 hover:bg-terravia-green text-white font-semibold py-3 rounded-xl transition-all duration-200 flex items-center justify-center space-x-2">
+                            <span>View Property Details</span>
+                            <i class="fa-solid fa-arrow-right text-xs text-terravia-gold"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PROPERTY CARD 6: KATAMPE EXTENSION -->
+                <div class="property-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover flex flex-col" data-type="For Sale" data-price="1200000000">
+                    <div class="relative h-64 overflow-hidden group">
+                        <video class="w-full h-full object-cover" src="media/katampe-extension.mp4" poster="media/katampe-extension-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+                        <div class="absolute top-4 left-4 bg-terravia-green text-terravia-gold text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-md">
+                            For Sale
+                        </div>
+                        <div class="absolute top-4 right-4 bg-black/60 backdrop-blur-md text-white text-xs px-2.5 py-1 rounded-md font-medium">
+                            <i class="fa-solid fa-video mr-1"></i> Video Tour
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white font-extrabold text-2xl drop-shadow-md">
+                            ₦1.2 Billion
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-semibold text-terravia-gold uppercase tracking-wider">Katampe Extension, Abuja</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">6-Bedroom Detached House</h3>
+                            <p class="text-xs text-slate-500 mb-4 flex items-center">
+                                <i class="fa-solid fa-location-dot text-terravia-green mr-1.5"></i> Katampe Extension, Abuja
+                            </p>
+
+                            <!-- SPECS GRID -->
+                            <div class="grid grid-cols-3 gap-2 py-3 border-y border-gray-100 text-xs font-medium text-slate-600 mb-6">
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Bedrooms</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-bed text-terravia-green mr-1"></i> 6 Beds</span>
+                                </div>
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Living Rooms</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-couch text-terravia-green mr-1"></i> 3</span>
+                                </div>
+                                <div class="flex flex-col items-center p-1.5 bg-gray-50 rounded-lg">
+                                    <span class="text-slate-400 text-[10px] uppercase">Broker Fee</span>
+                                    <span class="font-bold text-slate-800 flex items-center mt-0.5"><i class="fa-solid fa-percent text-terravia-green mr-1"></i> 5%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button onclick="openPropertyModal(6)" class="w-full bg-slate-900 hover:bg-terravia-green text-white font-semibold py-3 rounded-xl transition-all duration-200 flex items-center justify-center space-x-2">
+                            <span>View Property Details</span>
+                            <i class="fa-solid fa-arrow-right text-xs text-terravia-gold"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION C.5: NEIGHBORHOODS WE COVER -->
+    <section id="neighborhoods" class="py-24 bg-terravia-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-terravia-gold font-bold text-xs uppercase tracking-widest block mb-2">Where We Operate</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-terravia-green tracking-tight">Neighborhoods We Cover</h2>
+                <p class="text-slate-600 mt-2 max-w-xl mx-auto">Terravia has active listings across Abuja's most desirable districts. Tap an area to view available properties.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                <div onclick="scrollToListings('For Sale')" class="group cursor-pointer relative rounded-2xl overflow-hidden h-40 shadow-md hover:shadow-card-hover transition-all duration-300">
+                    <img src="media/katampe-main-poster.jpg" alt="Katampe Main" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                    <div class="absolute bottom-3 left-3 text-white font-bold">Katampe Main</div>
+                </div>
+                <div onclick="scrollToListings('For Sale')" class="group cursor-pointer relative rounded-2xl overflow-hidden h-40 shadow-md hover:shadow-card-hover transition-all duration-300">
+                    <img src="media/katampe-extension-poster.jpg" alt="Katampe Extension" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                    <div class="absolute bottom-3 left-3 text-white font-bold">Katampe Extension</div>
+                </div>
+                <div onclick="scrollToListings('For Rent')" class="group cursor-pointer relative rounded-2xl overflow-hidden h-40 shadow-md hover:shadow-card-hover transition-all duration-300">
+                    <img src="media/guzape.jpeg" alt="Guzape" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                    <div class="absolute bottom-3 left-3 text-white font-bold">Guzape</div>
+                </div>
+                <div onclick="scrollToListings('For Rent')" class="group cursor-pointer relative rounded-2xl overflow-hidden h-40 shadow-md hover:shadow-card-hover transition-all duration-300">
+                    <img src="media/wuse2-poster.jpg" alt="Wuse 2" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                    <div class="absolute bottom-3 left-3 text-white font-bold">Wuse 2</div>
+                </div>
+                <div onclick="scrollToListings('For Rent')" class="group cursor-pointer relative rounded-2xl overflow-hidden h-40 shadow-md hover:shadow-card-hover transition-all duration-300">
+                    <img src="media/maitama-aso-drive-poster.jpg" alt="Maitama, Aso Drive" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                    <div class="absolute bottom-3 left-3 text-white font-bold">Maitama</div>
+                </div>
             </div>
         </div>
     </section>
@@ -849,6 +1020,45 @@
         </div>
     </section>
 
+    <!-- SECTION G.5: PROMOTIONS, UPDATES & TEAM -->
+    <section id="promotions" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-terravia-gold font-bold text-xs uppercase tracking-widest block mb-2">Stay In The Loop</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-terravia-green tracking-tight">Latest Promotions &amp; Updates</h2>
+                <p class="text-slate-600 mt-2 max-w-xl mx-auto">Follow our weekly flyers and land offers, and meet the Terravia team member behind our listings.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="rounded-2xl overflow-hidden shadow-md border border-gray-100 hover:shadow-card-hover transition-all duration-300">
+                    <img src="media/flyer-green-plots.jpeg" alt="Terravia Land Plots &amp; Estate Pricing" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-md border border-gray-100 hover:shadow-card-hover transition-all duration-300">
+                    <img src="media/flyer-august-1.jpeg" alt="Welcome to August — Invest with Terravia" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-md border border-gray-100 hover:shadow-card-hover transition-all duration-300">
+                    <img src="media/flyer-august-2.jpeg" alt="Welcome to August — Invest with Terravia" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-md border border-gray-100 hover:shadow-card-hover transition-all duration-300">
+                    <img src="media/flyer-happy-weekend.jpeg" alt="Happy Weekend — Invest with Terravia" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-md border border-gray-100 hover:shadow-card-hover transition-all duration-300">
+                    <img src="media/flyer-brand-new-week.jpeg" alt="It's A Brand New Week — Invest with Terravia" class="w-full h-64 object-cover">
+                </div>
+                <div class="md:col-span-2 lg:col-span-1 rounded-2xl overflow-hidden shadow-md border border-gray-100 hover:shadow-card-hover transition-all duration-300 flex flex-col items-center justify-center bg-terravia-cream p-6 text-center">
+                    <img src="media/agent-epelle-preye.jpeg" alt="Epelle Preye — Terravia Services Limited" class="w-28 h-28 rounded-full object-cover mb-4 border-4 border-terravia-gold/40">
+                    <h3 class="font-bold text-terravia-green text-lg">Epelle Preye</h3>
+                    <p class="text-xs text-slate-500 mb-3">Terravia Services Limited</p>
+                    <div class="flex items-center space-x-4 text-terravia-green text-lg">
+                        <a href="#" title="LinkedIn: Epelle Preye" class="hover:text-terravia-gold transition"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#" title="Facebook: Epelle Preye" class="hover:text-terravia-gold transition"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" title="TikTok: @terraviaproperties" class="hover:text-terravia-gold transition"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- SECTION H: FOOTER & MANDATORY LEGAL COMPLIANCE -->
     <footer class="bg-terravia-greenDark text-gray-300 pt-16 pb-8 border-t border-terravia-green/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -913,7 +1123,7 @@
                         <li class="flex items-center space-x-3">
                             <i class="fa-solid fa-phone text-terravia-gold"></i>
                             <span>+234 803 9559 760</span>
-                            <span>+234 802 7926 510</span>
+                            <span>+234 802 7916 510</span>
                         </li>
                         <!-- PLACEHOLDER: Email address -->
                         <li class="flex items-center space-x-3">
@@ -1017,46 +1227,91 @@
     <!-- JAVASCRIPT LOGIC -->
     <script>
         
-        // Property Data Mock Store
+        // Property Data Store — Terravia live listings
         const propertiesData = [
             {
                 id: 1,
-                title: "Modern Suburban Villa",
-                type: "Villa",
-                price: "$850,000",
-                rawPrice: 850000,
-                location: "1422 Oakridge Lane, Grandview",
-                beds: 4,
-                baths: 3.5,
-                sqft: "3,200",
-                img: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
-                description: "An architectural masterpiece nestled in the tranquil neighborhood of Grandview. Features double-height living rooms, designer kitchen with quartz countertops, manicured garden, and smart home automation."
+                title: "Newly Built 3-Bedroom Apartment",
+                type: "For Sale",
+                price: "₦160,000,000",
+                rawPrice: 160000000,
+                location: "Katampe Main, Abuja (First Floor)",
+                beds: 3,
+                baths: "All Ensuite",
+                sqft: null,
+                img: "media/katampe-main-poster.jpg",
+                video: "media/katampe-main.mp4",
+                description: "Newly built 3-bedroom apartment on the first floor, sold with all AC units installed. Standard finished modern kitchen, 24/7 inverter power supply, borehole and clean water supply, dining area, guest convenience, store, security house, ample parking and a serene, tarred-road neighborhood. Price: ₦160,000,000. Brokers fee: 5%. DM for details & inspection."
             },
             {
                 id: 2,
-                title: "Downtown Executive Penthouse",
-                type: "Penthouse",
-                price: "$1,200,000",
-                rawPrice: 1200000,
-                location: "88 Skyline Blvd, Suite 4200",
-                beds: 3,
-                baths: 3,
-                sqft: "2,400",
-                img: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
-                description: "Panoramic city skyline views from floor-to-ceiling windows. Private elevator access, wrap-around terrace, bespoke wine cellar, and 24/7 concierge services by Terravia."
+                title: "Exquisite 5-Bedroom Smart Duplex",
+                type: "For Rent",
+                price: "₦60,000,000 / annum",
+                rawPrice: 60000000,
+                location: "Guzape, Abuja",
+                beds: 5,
+                baths: "All Ensuite",
+                sqft: null,
+                img: "media/guzape.jpeg",
+                video: null,
+                description: "Exquisitely finished 5-bedroom smart duplex crafted for those who demand elegance, privacy and uninterrupted comfort. Fully automated smart home, private ultra-quiet generator, dedicated inverter system, exclusive private movie theater, premium finishes and spacious en-suite bedrooms. Rent: ₦60,000,000 per annum. Refundable caution: ₦3,000,000. Agency & legal fees: 20%. For private inspections, send us a DM."
             },
             {
                 id: 3,
-                title: "Contemporary Family Residence",
-                type: "Residence",
-                price: "$550,000",
-                rawPrice: 550000,
-                location: "504 Meadowbrook Way, Suburbia",
-                beds: 3,
-                baths: 2,
-                sqft: "1,850",
-                img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
-                description: "Perfectly designed for modern family living with energy-efficient solar features, open concept layout, spacious backyard, and proximity to top-tier schools."
+                title: "Serviced & Furnished Mini Estate",
+                type: "For Rent",
+                price: "From ₦2,000,000 / annum",
+                rawPrice: 22000000,
+                location: "Wuse 2, Abuja",
+                beds: "Studio – 5 Bed",
+                baths: "Varies",
+                sqft: null,
+                img: "media/wuse2-poster.jpg",
+                video: "media/wuse2.mp4",
+                description: "Luxury serviced and furnished residential apartments and commercial spaces available for lease at a premium mini estate in Wuse 2. Available: 1 Executive 5-Bedroom Suite (₦22M/yr), 5 units of 3-bedroom apartments (₦17M/yr each), 6 units of 2-bedroom apartments (₦12M/yr each), 4 studio apartments (₦5M/yr), 2 units of 1-bedroom apartments with living room (₦7M/yr) and 16 single rooms (₦2M/yr). Brokerage fee: 20%. Service charge to be discussed. Serene and highly accessible — ideal for luxury living, hospitality, corporate accommodation and commercial use."
+            },
+            {
+                id: 4,
+                title: "5-Bedroom Detached Home + 2 Room BQ",
+                type: "For Rent",
+                price: "₦100,000,000 / annum",
+                rawPrice: 100000000,
+                location: "Maitama (Aso Drive), Abuja",
+                beds: 5,
+                baths: "All Ensuite",
+                sqft: null,
+                img: "media/maitama-aso-drive-poster.jpg",
+                video: "media/maitama-aso-drive.mp4",
+                description: "5-bedroom detached home with 2-room BQ, suitable for an office or private residence. Rent: ₦100,000,000 per annum (2 years payment required). Agency and legal fees: 20%. DM for more details and inspections."
+            },
+            {
+                id: 5,
+                title: "2-Bedroom Apartment (New Listing)",
+                type: "For Sale",
+                price: "₦60,000,000 per flat",
+                rawPrice: 60000000,
+                location: "Pirotti Estate, Dawaki, Abuja",
+                beds: 2,
+                baths: "Ensuite",
+                sqft: null,
+                img: "media/pirotti-dawaki-flyer.jpeg",
+                video: null,
+                description: "Price reviewed — was ₦65,000,000, now ₦60,000,000 per flat. Two units of 2-bedroom apartments available in this brand-new listing, to be delivered finished. Brokers fee: 5%. DM for enquiries and inspection. Map: https://maps.app.goo.gl/y2f4XELtku3qRKij8"
+            },
+            {
+                id: 6,
+                title: "6-Bedroom Detached House",
+                type: "For Sale",
+                price: "₦1,200,000,000",
+                rawPrice: 1200000000,
+                location: "Katampe Extension, Abuja",
+                beds: 6,
+                baths: "All Ensuite",
+                sqft: null,
+                img: "media/katampe-extension-poster.jpg",
+                video: "media/katampe-extension.mp4",
+                description: "Six-bedroom detached house with fitted kitchen, all rooms en-suite, 2 balconies, 3 living rooms, BQ, gate house, elevator shaft, ample parking, beautiful scenery and great landscaping. Price: ₦1,200,000,000. Broker fee: 5% of purchase price. DM for enquiries and inspection."
             }
         ];
 
@@ -1090,6 +1345,12 @@
 
             // Apply quick filter on cards
             filterProperties(type || 'all');
+        }
+
+        // Scroll to listings and apply a filter (used by Neighborhoods cards)
+        function scrollToListings(category) {
+            document.getElementById('listings').scrollIntoView({ behavior: 'smooth' });
+            filterProperties(category);
         }
 
         // Filter Grid Properties
@@ -1213,9 +1474,12 @@
             if (!item) return;
 
             const container = document.getElementById('modalPropertyContent');
+            const mediaHtml = item.video
+                ? `<video class="w-full h-72 object-cover rounded-xl mb-6" src="${item.video}" poster="${item.img}" controls autoplay muted loop playsinline></video>`
+                : `<img src="${item.img}" alt="${item.title}" class="w-full h-72 object-cover rounded-xl mb-6">`;
             container.innerHTML = `
-                <img src="${item.img}" alt="${item.title}" class="w-full h-72 object-cover rounded-xl mb-6">
-                <span class="text-xs font-bold text-terravia-gold uppercase tracking-wider">${item.type} • For Sale</span>
+                ${mediaHtml}
+                <span class="text-xs font-bold text-terravia-gold uppercase tracking-wider">${item.type}</span>
                 <h3 class="text-2xl font-bold text-slate-900 mt-1">${item.title}</h3>
                 <p class="text-terravia-green font-extrabold text-2xl my-2">${item.price}</p>
                 <p class="text-xs text-slate-500 mb-4 flex items-center">
@@ -1223,10 +1487,9 @@
                 </p>
                 <p class="text-slate-600 text-sm leading-relaxed mb-6 font-light">${item.description}</p>
                 
-                <div class="grid grid-cols-3 gap-4 p-4 bg-gray-50 rounded-xl mb-6 text-center text-xs font-semibold">
-                    <div><span class="text-gray-400 block text-[10px] uppercase">Bedrooms</span>${item.beds} Beds</div>
-                    <div><span class="text-gray-400 block text-[10px] uppercase">Bathrooms</span>${item.baths} Baths</div>
-                    <div><span class="text-gray-400 block text-[10px] uppercase">Area</span>${item.sqft} sqft</div>
+                <div class="grid grid-cols-2 gap-4 p-4 bg-gray-50 rounded-xl mb-6 text-center text-xs font-semibold">
+                    <div><span class="text-gray-400 block text-[10px] uppercase">Bedrooms</span>${item.beds}</div>
+                    <div><span class="text-gray-400 block text-[10px] uppercase">Bathrooms</span>${item.baths}</div>
                 </div>
 
                 <button onclick="closeModal('propertyModal'); openModal('consultationModal')" class="w-full bg-terravia-green hover:bg-terravia-greenLight text-white font-bold py-3.5 rounded-xl transition">
